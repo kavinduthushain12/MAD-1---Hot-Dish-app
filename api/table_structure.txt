@@ -1,0 +1,25 @@
+Table: users
+user_id - int(11)
+full_name - varchar(100)
+email - varchar(100)
+password - varchar(255)
+phone - varchar(20)
+role - enum('user','admin')
+created_at - timestamp
+
+Table: menu_items
+item_id - int(11)
+name - varchar(100)
+description - text
+price - decimal(10,2)
+category - varchar(50)
+image - varchar(255)
+created_at - timestamp
+
+Table: cart_items
+cart_id - int(11)
+user_id - int(11)
+item_id - int(11)
+quantity - int(11)
+created_at - timestamp
+
